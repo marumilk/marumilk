@@ -1,7 +1,7 @@
 name: Metrics
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "0 18 * * *" # daily, ~5am Melbourne; hourly runs flooded the repo with 25k commits
 
   workflow_dispatch:
   push:
