@@ -7,7 +7,7 @@
 ### Senior Software Development Engineer passionate in helping people succeed~!
 
 - 🏗️ I'm a Senior Software Development Engineer at **[Visibuild](https://visibuild.com/)**, pushing the construction industry forward with Rails and React.
-- 🏭 I've been building **Visibuild Factory**, our internal AI software factory: hand it a dependency update, a small feature or a bug from Linear, and a Claude coding agent works in an isolated AWS sandbox, proves its change against CI and opens the PR for a human to review.
+- 🏭 I'm helping build and improve **Visibuild Factory**, our internal AI software factory where Claude coding agents turn Linear tickets into tested PRs.
 - 🤖 Lately I've been building tools for working alongside AI coding agents, like **[bb-plugin-walkthrough](https://github.com/marumilk/bb-plugin-walkthrough)** for guided code review walkthroughs.
 - 🗾 On the side I'm making **Onboarding into Japan**, a SwiftUI app for moving to, living in and handling emergencies in Japan, with its content served from a headless CMS so new guides ship without an app update.
 - ✍️ I sometimes write on Medium, like [Set and Forget: easy team health checks with Typeform, Notion and GRID](https://abbydurbridge.medium.com/set-and-forget-make-team-health-checks-easy-with-typeform-notion-and-grid-d7569c39bef5).
