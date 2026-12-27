@@ -4,9 +4,9 @@
 <h1>Hi & Welcome <img src="images/peach-cat-animated.gif" height="35" width="35" alt="Animated peach cat" /> I'm Abby</h1>
 </div>
 
-### Software Engineer passionate in helping people succeed~!
+### Senior Software Development Engineer passionate in helping people succeed~!
 
-- 🏗️ I'm a software engineer at **[Visibuild](https://visibuild.com/)**, pushing the construction industry forward with Rails and React.
+- 🏗️ I'm a Senior Software Development Engineer at **[Visibuild](https://visibuild.com/)**, pushing the construction industry forward with Rails and React.
 - 🏭 I've been building **Visibuild Factory**, our internal AI software factory: hand it a dependency update, a small feature or a bug from Linear, and a Claude coding agent works in an isolated AWS sandbox, proves its change against CI and opens the PR for a human to review.
 - 🤖 Lately I've been building tools for working alongside AI coding agents, like **[bb-plugin-walkthrough](https://github.com/marumilk/bb-plugin-walkthrough)** for guided code review walkthroughs.
 - 🗾 On the side I'm making **Onboarding into Japan**, a SwiftUI app for moving to, living in and handling emergencies in Japan, with its content served from a headless CMS so new guides ship without an app update.
